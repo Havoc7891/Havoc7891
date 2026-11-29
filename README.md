@@ -11,11 +11,11 @@ My name is **René "Havoc" Nicolaus**. I'm a Senior Software Engineer and Indie 
 
 ## 📰 Latest News
 
+- 11/29/2026 - [havCSON v0.7.0 Released](https://havoc.de/articles/2026-11-29)
 - 11/27/2026 - [havCSON v0.6.1 Released](https://havoc.de/articles/2026-11-27)
 - 11/26/2026 - [havCSON v0.6.0 Released](https://havoc.de/articles/2026-11-26)
 - 11/25/2026 - [A New Look for My Avatar](https://havoc.de/articles/2026-11-25)
 - 11/22/2026 - [havSF2 v0.1.0 Released](https://havoc.de/articles/2026-11-22)
-- 11/21/2026 - [Reckless Road - Milestone 1 of My Road Rash-Style Game](https://havoc.de/articles/2026-11-21)
 
 [More news on havoc.de](https://havoc.de/articles)
 
@@ -33,7 +33,7 @@ A first look at my Fury³-inspired game, Exeligmos.
   <tr>
     <td align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=5cOj5ihNvDA"><img src="https://i.ytimg.com/vi/5cOj5ihNvDA/maxresdefault.jpg" width="400" alt="Reckless Road - Milestone 1 | November 21, 2026" title="Reckless Road - Milestone 1 | November 21, 2026" aria-label="Reckless Road - Milestone 1 | November 21, 2026"></a>
-      <div align="left" title="53 views | November 21, 2026" aria-label="53 views 7 days ago">▷ 53&nbsp;&nbsp;7d ago</div>
+      <div align="left" title="53 views | November 21, 2026" aria-label="53 views 8 days ago">▷ 53&nbsp;&nbsp;8d ago</div>
     </td>
     <td align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=5n2FRqAc4hI"><img src="https://i.ytimg.com/vi/5n2FRqAc4hI/maxresdefault.jpg" width="400" alt="Hellbender on Windows 11: Joystick &amp; Fullscreen Fixes with havGamePatcher | October 25, 2026" title="Hellbender on Windows 11: Joystick &amp; Fullscreen Fixes with havGamePatcher | October 25, 2026" aria-label="Hellbender on Windows 11: Joystick &amp; Fullscreen Fixes with havGamePatcher | October 25, 2026"></a>
