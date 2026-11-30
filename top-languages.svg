@@ -4,8 +4,8 @@
 <clipPath id="barClip"><rect x="0" y="2" width="720" height="8" rx="4.0" ry="4.0" /></clipPath>
 </defs>
 <g clip-path="url(#barClip)">
-<rect x="0.00" y="2" width="601.99" height="8" fill="#f34b7d" />
-<rect x="601.99" y="2" width="31.54" height="8" fill="#7355dd" />
+<rect x="0.00" y="2" width="601.92" height="8" fill="#f34b7d" />
+<rect x="601.92" y="2" width="31.61" height="8" fill="#7355dd" />
 <rect x="633.53" y="2" width="22.54" height="8" fill="#3572a5" />
 <rect x="656.06" y="2" width="22.03" height="8" fill="#3178c6" />
 <rect x="678.10" y="2" width="15.19" height="8" fill="#e34c26" />
