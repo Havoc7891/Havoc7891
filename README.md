@@ -11,11 +11,11 @@ My name is **René "Havoc" Nicolaus**. I'm a Senior Software Engineer and Indie 
 
 ## 📰 Latest News
 
+- 12/06/2026 - [havMediaControls v1.3.3.0 Released](https://havoc.de/articles/2026-12-06)
 - 11/29/2026 - [havCSON v0.7.0 Released](https://havoc.de/articles/2026-11-29)
 - 11/27/2026 - [havCSON v0.6.1 Released](https://havoc.de/articles/2026-11-27)
 - 11/26/2026 - [havCSON v0.6.0 Released](https://havoc.de/articles/2026-11-26)
 - 11/25/2026 - [A New Look for My Avatar](https://havoc.de/articles/2026-11-25)
-- 11/22/2026 - [havSF2 v0.1.0 Released](https://havoc.de/articles/2026-11-22)
 
 [More news on havoc.de](https://havoc.de/articles)
 
